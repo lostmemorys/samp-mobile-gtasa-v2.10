@@ -42,7 +42,7 @@ layout.buildDirectory.set(rootProject.file("build/app"))
 def webLauncherEnabled = providers.gradleProperty("sampWebLauncher").orElse("true").get().toBoolean()
 def webLauncherAssets = rootProject.file("web_launcher/dist")
 android {
-    namespace "com.sampmobile.launcher"
+    namespace "com.lostsampmobile.core"
     compileSdk 35
 
     aaptOptions {
